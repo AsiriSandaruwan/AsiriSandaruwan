@@ -1,7 +1,7 @@
 ### Hi there 👋 I'm Asiri
 
 # 💫 About Me:
-💼 I'm a Full Stack Developer building and deploying business systems for a logistics company with Java, Spring Boot and React, including an AI chatbot that answers staff business questions.
+💼 I'm a Full Stack Developer building and deploying business systems for a logistics company with Java, Spring Boot and React, including an AI chatbot.
 
 🎓 BSc (Hons) in Computer Science, University of Jaffna.
 

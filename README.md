@@ -3,6 +3,8 @@
 # 💫 About Me:
 💼 I'm a Full Stack Developer building and deploying business systems for a logistics company with Java, Spring Boot and React.
 
+🤖 I've also integrated an LLM API into a business system as an AI chatbot that answers staff questions from the system's reports.
+
 🎓 BSc (Hons) in Computer Science, University of Jaffna.
 
 📍 Colombo, Sri Lanka
